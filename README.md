@@ -158,3 +158,4 @@ This logs in as a customer, a provider and an admin, and checks that every route
 - Verification takes text details only, with no document upload
 - Time slots already taken are not greyed out on the booking form (the server still refuses overlaps)
 - Images are stored on the local disk, so a hosted version would need cloud storage
+"# SkillConnect" 
