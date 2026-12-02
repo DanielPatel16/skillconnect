@@ -1,0 +1,45 @@
+# ---------- Dependencies ----------
+node_modules/
+
+# ---------- Secrets and environment files ----------
+# Never push these (database password, JWT secret, etc.)
+.env
+.env.*
+!.env.example
+
+# ---------- Uploaded files (portfolio images) ----------
+# The folder itself is kept (see .gitkeep below), the pictures are not
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ---------- Frontend build output ----------
+frontend/build/
+build/
+dist/
+
+# ---------- Test and coverage output ----------
+coverage/
+
+# ---------- Logs ----------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Package manager extras ----------
+.npm/
+.yarn/
+.pnp.*
+
+# ---------- Editor and OS files ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# ---------- Temporary files ----------
+*.tmp
+*.bak
